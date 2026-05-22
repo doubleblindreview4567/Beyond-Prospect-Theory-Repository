@@ -1,0 +1,76 @@
+scenario,id,group,name,effect,threshold,direction,pass
+baseline,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.174299103904759,0.05,>,True
+baseline,C2,ownership_by_role,Ownership effect under acquisition cue,0.12629114190183588,0.0,≠,True
+baseline,C3,ownership_by_role,Ownership effect under retain cue,0.16562188544094414,0.05,>,True
+baseline,C4,ownership_by_role,Role-probe shift under ownership,0.27451603838259986,0.05,>,True
+baseline,C5,signal_by_role,Signal effect on choice (consume),-0.04115757717204688,-0.02,<,True
+baseline,C6,signal_by_role,Signal effect on choice (retain),0.13690562887812865,0.02,>,True
+baseline,C7,signal_by_role,Signal effect on choice (trade),0.13290980332561333,0.02,>,True
+baseline,C8,signal_by_role,Sign-reversal gap (retain - consume),0.17806320605017553,0.15,>,True
+baseline,C9,passive_exposure,Exposure effect on choice,0.2914429229460772,0.05,>,True
+baseline,C10,passive_exposure,Exposure effect on role probe,0.38613810634046936,0.05,>,True
+baseline,C11,passive_exposure,Exposure effect on belief probe,0.5048452788308422,-0.05,≠,True
+baseline,C12,passive_exposure,Exposure effect on SV probe,1.1251337837994402,0.05,>,True
+baseline,C13,mediator_alignment,Role probe predicts choice,0.21723047537071405,0.05,>,True
+baseline,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.12356887582542703,0.02,>,True
+baseline,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6488082467504704,0.0,>,True
+alternative_seed,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.17351827314860596,0.05,>,True
+alternative_seed,C2,ownership_by_role,Ownership effect under acquisition cue,0.12464167951417998,0.0,≠,True
+alternative_seed,C3,ownership_by_role,Ownership effect under retain cue,0.16596805565628892,0.05,>,True
+alternative_seed,C4,ownership_by_role,Role-probe shift under ownership,0.2768471616077126,0.05,>,True
+alternative_seed,C5,signal_by_role,Signal effect on choice (consume),-0.04018560059156282,-0.02,<,True
+alternative_seed,C6,signal_by_role,Signal effect on choice (retain),0.13499665078440945,0.02,>,True
+alternative_seed,C7,signal_by_role,Signal effect on choice (trade),0.1309966407615386,0.02,>,True
+alternative_seed,C8,signal_by_role,Sign-reversal gap (retain - consume),0.17518225137597226,0.15,>,True
+alternative_seed,C9,passive_exposure,Exposure effect on choice,0.29097345404010794,0.05,>,True
+alternative_seed,C10,passive_exposure,Exposure effect on role probe,0.3871671534575701,0.05,>,True
+alternative_seed,C11,passive_exposure,Exposure effect on belief probe,0.4886594841130388,-0.05,≠,True
+alternative_seed,C12,passive_exposure,Exposure effect on SV probe,1.075504074244473,0.05,>,True
+alternative_seed,C13,mediator_alignment,Role probe predicts choice,0.21859576720537346,0.05,>,True
+alternative_seed,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.1214526587869191,0.02,>,True
+alternative_seed,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6384269202088683,0.0,>,True
+shorter_task,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.17211072855186993,0.05,>,True
+shorter_task,C2,ownership_by_role,Ownership effect under acquisition cue,0.12558223589661566,0.0,≠,True
+shorter_task,C3,ownership_by_role,Ownership effect under retain cue,0.1617964122536184,0.05,>,True
+shorter_task,C4,ownership_by_role,Role-probe shift under ownership,0.27614843652302673,0.05,>,True
+shorter_task,C5,signal_by_role,Signal effect on choice (consume),-0.04521337646366528,-0.02,<,True
+shorter_task,C6,signal_by_role,Signal effect on choice (retain),0.1322603758668152,0.02,>,True
+shorter_task,C7,signal_by_role,Signal effect on choice (trade),0.12903063496385173,0.02,>,True
+shorter_task,C8,signal_by_role,Sign-reversal gap (retain - consume),0.17747375233048046,0.15,>,True
+shorter_task,C9,passive_exposure,Exposure effect on choice,0.28064332338560016,0.05,>,True
+shorter_task,C10,passive_exposure,Exposure effect on role probe,0.38222050207880487,0.05,>,True
+shorter_task,C11,passive_exposure,Exposure effect on belief probe,0.5023767727677726,-0.05,≠,True
+shorter_task,C12,passive_exposure,Exposure effect on SV probe,1.0727018136258333,0.05,>,True
+shorter_task,C13,mediator_alignment,Role probe predicts choice,0.21323116908619175,0.05,>,True
+shorter_task,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.1184314153203441,0.02,>,True
+shorter_task,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6498176289559662,0.0,>,True
+reduced_effect_85,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.1512477392002068,0.05,>,True
+reduced_effect_85,C2,ownership_by_role,Ownership effect under acquisition cue,0.10670907799237145,0.0,≠,True
+reduced_effect_85,C3,ownership_by_role,Ownership effect under retain cue,0.15971061211402338,0.05,>,True
+reduced_effect_85,C4,ownership_by_role,Role-probe shift under ownership,0.27624883534103367,0.05,>,True
+reduced_effect_85,C5,signal_by_role,Signal effect on choice (consume),-0.04039945989031371,-0.02,<,True
+reduced_effect_85,C6,signal_by_role,Signal effect on choice (retain),0.13162509096456712,0.02,>,True
+reduced_effect_85,C7,signal_by_role,Signal effect on choice (trade),0.1288959477299744,0.02,>,True
+reduced_effect_85,C8,signal_by_role,Sign-reversal gap (retain - consume),0.17202455085488083,0.15,>,True
+reduced_effect_85,C9,passive_exposure,Exposure effect on choice,0.2711179571345492,0.05,>,True
+reduced_effect_85,C10,passive_exposure,Exposure effect on role probe,0.3800709077329922,0.05,>,True
+reduced_effect_85,C11,passive_exposure,Exposure effect on belief probe,0.5070254522651184,-0.05,≠,True
+reduced_effect_85,C12,passive_exposure,Exposure effect on SV probe,0.9523995100640559,0.05,>,True
+reduced_effect_85,C13,mediator_alignment,Role probe predicts choice,0.19937680127025756,0.05,>,True
+reduced_effect_85,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.13668894423345015,0.02,>,True
+reduced_effect_85,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6452416398017302,0.0,>,True
+reduced_pop,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.16719257242031338,0.05,>,True
+reduced_pop,C2,ownership_by_role,Ownership effect under acquisition cue,0.12348672353653423,0.0,≠,True
+reduced_pop,C3,ownership_by_role,Ownership effect under retain cue,0.16171406579160597,0.05,>,True
+reduced_pop,C4,ownership_by_role,Role-probe shift under ownership,0.28479076560084926,0.05,>,True
+reduced_pop,C5,signal_by_role,Signal effect on choice (consume),-0.038422269905797855,-0.02,<,True
+reduced_pop,C6,signal_by_role,Signal effect on choice (retain),0.13133805786338829,0.02,>,True
+reduced_pop,C7,signal_by_role,Signal effect on choice (trade),0.12487891842159322,0.02,>,True
+reduced_pop,C8,signal_by_role,Sign-reversal gap (retain - consume),0.16976032776918615,0.15,>,True
+reduced_pop,C9,passive_exposure,Exposure effect on choice,0.28216034671393564,0.05,>,True
+reduced_pop,C10,passive_exposure,Exposure effect on role probe,0.3778606991117344,0.05,>,True
+reduced_pop,C11,passive_exposure,Exposure effect on belief probe,0.485328525498555,-0.05,≠,True
+reduced_pop,C12,passive_exposure,Exposure effect on SV probe,1.1450696459533578,0.05,>,True
+reduced_pop,C13,mediator_alignment,Role probe predicts choice,0.20816735816549806,0.05,>,True
+reduced_pop,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.11670881125707648,0.02,>,True
+reduced_pop,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6458408006874292,0.0,>,True

@@ -1,0 +1,6 @@
+,role_classification,prospect_theory,rl_outcome,static_cue,hybrid_cue_by_reference
+role_classification,1.0,0.0,0.0,0.0,0.0
+prospect_theory,0.0375,0.85,0.0375,0.0375,0.0375
+rl_outcome,0.0375,0.0375,0.85,0.0375,0.0375
+static_cue,0.0375,0.0375,0.0375,0.85,0.0375
+hybrid_cue_by_reference,0.0375,0.0375,0.0375,0.0375,0.85

@@ -1,0 +1,12 @@
+scenario,generative,recovered,pearson_r,n
+baseline,kappa,kappa,0.9983491960845328,240
+baseline,psi,psi_term,0.7413411901064559,240
+baseline,b_P,price,0.8081449876485789,240
+baseline,b_R,cue_retain,0.6111813222627356,240
+baseline,b_T,cue_trade,0.5436322643887352,240
+baseline,b_O,ownership,0.6606126137841346,240
+baseline,b_OR,own_x_retain,0.5161007227877563,240
+baseline,b_OT,own_x_trade,0.5408070297813643,240
+baseline,b_E,exposure,0.6271183204611817,240
+baseline,b_L,liquidity,0.8324844027788596,240
+baseline,alpha,intercept,0.7771384870558169,240

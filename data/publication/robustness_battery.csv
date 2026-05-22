@@ -1,0 +1,6 @@
+scenario,contrasts_total,contrasts_pass,param_recovery_total,param_recovery_pass,total,total_pass
+baseline,15,15,11,11,26,26
+alternative_seed,15,15,11,10,26,25
+shorter_task,15,15,11,6,26,21
+reduced_effect_85,15,15,11,11,26,26
+reduced_pop,15,15,11,9,26,24

@@ -1,0 +1,16 @@
+scenario,id,group,name,effect,threshold,direction,pass
+baseline,C1,ownership_by_role,Role-cue effect on choice (no ownership),0.174299103904759,0.05,>,True
+baseline,C2,ownership_by_role,Ownership effect under acquisition cue,0.12629114190183588,0.0,≠,True
+baseline,C3,ownership_by_role,Ownership effect under retain cue,0.16562188544094414,0.05,>,True
+baseline,C4,ownership_by_role,Role-probe shift under ownership,0.27451603838259986,0.05,>,True
+baseline,C5,signal_by_role,Signal effect on choice (consume),-0.04115757717204688,-0.02,<,True
+baseline,C6,signal_by_role,Signal effect on choice (retain),0.13690562887812865,0.02,>,True
+baseline,C7,signal_by_role,Signal effect on choice (trade),0.13290980332561333,0.02,>,True
+baseline,C8,signal_by_role,Sign-reversal gap (retain - consume),0.17806320605017553,0.15,>,True
+baseline,C9,passive_exposure,Exposure effect on choice,0.2914429229460772,0.05,>,True
+baseline,C10,passive_exposure,Exposure effect on role probe,0.38613810634046936,0.05,>,True
+baseline,C11,passive_exposure,Exposure effect on belief probe,0.5048452788308422,-0.05,≠,True
+baseline,C12,passive_exposure,Exposure effect on SV probe,1.1251337837994402,0.05,>,True
+baseline,C13,mediator_alignment,Role probe predicts choice,0.21723047537071405,0.05,>,True
+baseline,C14,mediator_alignment,Belief probe predicts choice (retain/trade),0.12356887582542703,0.02,>,True
+baseline,C15,population_ordering,Population w_C < w_R < w_T ordering,0.6488082467504704,0.0,>,True
